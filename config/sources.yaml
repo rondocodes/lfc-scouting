@@ -1,0 +1,25 @@
+stats:
+  fbref:
+    route: claude_in_chrome   # or attached CSVs
+    tables: [standard, passing, possession, defense, gca]
+    max_pages_per_run: 40
+    pace_seconds_between_pages: 6
+  statsbomb_open:
+    route: github (statsbombpy)
+    use: method testing only
+
+feasibility:
+  - contract_and_value: Transfermarkt-style site (estimates, never fees)
+  - wages: wage database (estimates)
+  - news: web search + reporters
+
+intel_tiers:
+  1: Top national journalists, official club statements. Can move a ranking.
+  2: Established local beat reporters. Can move a ranking unless tier 1 contradicts.
+  3: Specialist analysts, dedicated fan communities. Context and video flags only.
+  4: Aggregators, rumour accounts. Logged only, never moves a ranking alone.
+
+rules:
+  - Respect each site's terms of use and rate limits.
+  - No bulk scraping of social media; targeted reads only.
+  - Every figure and claim carries a source link and a date.

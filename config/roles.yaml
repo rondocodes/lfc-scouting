@@ -1,0 +1,45 @@
+# Role profiles. Feature names map to columns produced by src/prepare.py.
+# Weights are relative within a role; tune at checkpoint 1.
+
+pressing_midfielder:
+  positions: [DM, CM]
+  anchors: [Alex Scott, Tyler Adams, Marcus Tavernier]
+  features:
+    pressures_p90: 1.0
+    counterpressures_p90: 1.0
+    recoveries_mid_att_third_p90: 1.0
+    tkl_int_padj_p90: 0.8
+    progressive_receptions_p90: 1.0
+    receptions_under_pressure_p90: 0.8
+    pass_cmp_under_pressure_pct: 1.0
+    progressive_passes_p90: 0.8
+
+technical_fullback:
+  positions: [FB, WB]
+  anchors: [Adrien Truffert]
+  features:
+    pressures_att_half_p90: 1.0
+    recoveries_p90: 0.6
+    progressive_passes_p90: 1.0
+    progressive_carries_p90: 0.8
+    pass_cmp_under_pressure_pct: 1.0
+    passes_final_third_p90: 0.8
+
+dropping_winger:
+  positions: [W, AM]
+  anchors: [Justin Kluivert, Antoine Semenyo]
+  features:
+    pressures_p90: 1.0
+    recoveries_att_third_p90: 0.8
+    receptions_between_lines_p90: 1.0
+    progressive_receptions_p90: 0.8
+    sca_p90: 0.8
+
+front_foot_centreback:
+  positions: [CB]
+  anchors: [Marcos Senesi]
+  features:
+    aggressive_actions_mid_third_p90: 1.0
+    interceptions_high_p90: 1.0
+    progressive_passes_p90: 1.0
+    long_pass_cmp_pct: 0.6

@@ -1,0 +1,46 @@
+# Board brief. DRAFT: values marked TODO need owner approval (checkpoint 1).
+approved: false
+approved_on: null
+
+window:
+  opens: 2027-01-01
+  runs_until: 2027-01-31
+
+roles_priority:          # TODO confirm order
+  - pressing_midfielder
+  - technical_fullback
+  - dropping_winger
+  - front_foot_centreback
+
+budget_gbp:
+  fee_ceiling: null      # TODO
+  weekly_wage_ceiling: null  # TODO
+
+filters:
+  min_minutes: 900
+  age_min: 19
+  age_max: 28
+  allow_loans: true
+  exclude_clubs: []      # TODO direct rivals unlikely to sell
+  include_ex_bournemouth: true   # TODO e.g. Alex Scott in or out
+
+leagues:
+  - Premier League
+  - La Liga
+  - Serie A
+  - Bundesliga
+  - Ligue 1
+  - Primeira Liga
+  - Eredivisie
+
+score_weights:           # all inputs scaled 0-1
+  fit: 0.35
+  quality: 0.25
+  feasibility: 0.20
+  risk: -0.10
+  cost: -0.10
+
+shortlist:
+  feasibility_top_n: 10
+  intel_top_n: 5
+  final_per_role: 5
