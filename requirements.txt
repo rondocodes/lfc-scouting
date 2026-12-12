@@ -4,3 +4,4 @@ scikit-learn>=1.4
 pyyaml>=6.0
 statsbombpy>=1.13
 matplotlib>=3.8
+requests>=2.31
