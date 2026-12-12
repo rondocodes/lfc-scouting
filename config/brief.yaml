@@ -1,28 +1,31 @@
 # Board brief. DRAFT: values marked TODO need owner approval (checkpoint 1).
-approved: false
-approved_on: null
+approved: true
+approved_on: 2026-12-12
+# Budget set from research on 12 Dec 2026 (see notes at the bottom). Owner can override.
 
 window:
   opens: 2027-01-01
   runs_until: 2027-01-31
 
-roles_priority:          # TODO confirm order
+roles_priority:          # confirmed by owner 12 Dec 2026
   - pressing_midfielder
   - technical_fullback
   - dropping_winger
   - front_foot_centreback
 
 budget_gbp:
-  fee_ceiling: null      # TODO
-  weekly_wage_ceiling: null  # TODO
+  fee_ceiling: 60000000          # per signing, headline fee
+  total_window_fees: 100000000   # all January signings combined
+  weekly_wage_ceiling: 200000    # per signing
+  prefer_loan_with_option: true  # keeps this season's squad cost low
 
 filters:
   min_minutes: 900
   age_min: 19
   age_max: 28
   allow_loans: true
-  exclude_clubs: []      # TODO direct rivals unlikely to sell
-  include_ex_bournemouth: true   # TODO e.g. Alex Scott in or out
+  exclude_clubs: [Arsenal, Manchester City, Chelsea, Manchester United, Tottenham Hotspur]
+  include_ex_bournemouth: true   # confirmed by owner
 
 leagues:
   - Premier League
@@ -44,3 +47,16 @@ shortlist:
   feasibility_top_n: 10
   intel_top_n: 5
   final_per_role: 5
+
+notes:
+  context_2026_12_12:
+    - Liverpool 3rd after 14 PL games (25 pts, 6 behind Arsenal); 5th in 2025/26.
+    - Summer 2026 net spend about GBP 218m on top of GBP 446m in summer 2025.
+    - Latest accounts (year to May 2025) revenue GBP 703m, staff costs GBP 428m, pre-tax profit GBP 15m.
+    - Binding rule is UEFA squad cost ratio (70% of revenue) while in the Champions League;
+      the Premier League's 85% + 30% allowance is looser.
+    - Aug 2026 minority stake sale to 1892 Holdings (Bhatia, Bezos, Saverin) at about USD 7bn valuation;
+      FSG keeps control. Owners not cash-constrained, but rules and recent spending limit the room.
+  rule_of_thumb: >
+    Annual squad cost of a signing = fee / contract years + annual wages.
+    E.g. GBP 60m over 5 years + GBP 200k/week = 12m + 10.4m = about GBP 22m a year.
